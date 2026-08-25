@@ -26,7 +26,7 @@ function Projects() {
       </div>
 
       <div>
-        <h3>Design de Produto</h3>
+      
 
         <article>
           <h4 className="sr-only">Suporte Taioba</h4>

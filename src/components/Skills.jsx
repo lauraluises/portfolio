@@ -11,6 +11,11 @@ function Skills() {
           <p>✿ Skills ✿</p>
           <p>✿ Skills ✿</p>
           <p>✿ Skills ✿</p>
+          <p>✿ Skills ✿</p>
+          <p>✿ Skills ✿</p>
+          <p>✿ Skills ✿</p>
+          <p>✿ Skills ✿</p>
+          <p>✿ Skills ✿</p>
         </div>
       </div>
 
