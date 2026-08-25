@@ -13,15 +13,17 @@ function Footer() {
       </div>
 
       <div className="contato-icones">
-        <a href="mailto:seuemail@gmail.com">
-           <img src="/icone-gmail.jpg" alt="E-mail" />
+        <a href="mailto:laurassluise@gmail.com">
+           <img src="./icone-gmail.jpg" alt="E-mail" />
+         
         </a>
         <a href="https://www.linkedin.com/in/seu-perfil" target="_blank" rel="noopener noreferrer">
-          <img src="/linkedin-logo.png" alt="LinkedIn" />
+          <img src="./linkedin-logo.png" alt="LinkedIn" />
         </a>
       </div>
 
       <p className="assinatura">feito por laura luise. sim, eu fiz tudo isso.</p>
+      
     </footer>
   )
 }

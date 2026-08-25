@@ -31,17 +31,17 @@ function Projects() {
         <article>
           <h4 className="sr-only">Suporte Taioba</h4>
 
-          <img src="/taioba-capa1.png" alt="" className="projeto-imagem" />
+          <img src="./taioba-capa1.png" alt="" className="projeto-imagem" />
 
           <div className="projeto-video-linha">
             <video autoPlay muted loop playsInline className="projeto-video">
-              <source src="/taioba-controle360.mp4" type="video/mp4" />
+              <source src="./taioba-controle360.mp4" type="video/mp4" />
             </video>
             <p>Esse controle foi meu primeiro contato com o Fusion 360, ainda no comecinho da curva de aprendizado. Modelei cada peça testando encaixe, proporção e como as formas conversavam entre si: o joystick, os botões, a curvatura da base. Fiz pensando na persona que iria utilizar o produto: uma pessoa idosa, que tem um apego pelo analógico, então por isso o controle tem poucos botões e tem funcionalidades claras e objetivas.</p>
           </div>
 
           <div className="projeto-prancha-linha">
-            <img src="/prancha-taioba.png" alt="Prancha de apresentação do Suporte Taioba" className="projeto-prancha" />
+            <img src="./prancha-taioba.png" alt="Prancha de apresentação do Suporte Taioba" className="projeto-prancha" />
             <p>Essa foi a prancha de apresentação do nosso projeto, fiz com tons neutros pra condizer com o estilo e conceito do produto, com as vistas do produto e como é o tamanho dele ao lado do manequin do tamanho da persona utilizada durante todo o projeto.</p>
           </div>
 
@@ -54,7 +54,7 @@ function Projects() {
 
       <div>
         <h3 className="sr-only">Modelagem 3D</h3>
-        <img src="/lettering-modelagem3d.png" alt="Modelagem 3D" className="categoria-lettering" />
+        <img src="./lettering-modelagem3d.png" alt="Modelagem 3D" className="categoria-lettering" />
 
         <article>
           <h4 className="sr-only">Isaura</h4>
@@ -62,10 +62,10 @@ function Projects() {
           <div className="isaura-midia">
             <p className="isaura-texto">Foi um trabalho feito na aula de Modelagem Digital, inspirado em um anel que já existia, que era da minha avó Isaura. Além da modelagem, o trabalho também consistia em fazer um cartaz publicitário acerca da peça modelada.</p>
 
-            <img src="/isaura-poster.png" alt="" className="isaura-midia-item" />
+            <img src="./isaura-poster.png" alt="" className="isaura-midia-item" />
 
             <video autoPlay muted loop playsInline className="isaura-midia-item">
-              <source src="/isaura-modelagem-360.mp4" type="video/mp4" />
+              <source src="./isaura-modelagem-360.mp4" type="video/mp4" />
             </video>
           </div>
 
@@ -78,12 +78,12 @@ function Projects() {
           <p>Outros trabalhos feitos na matéria de Modelagem Digital, a Hello Kitty foi meu primeiro contato com o Blender, e o quarto isométrico foi o trabalho final dessa matéria</p>
 
           <div className="galeria-modelos">
-            <img src="/modelo-1.png" alt="Modelo 3D" onClick={ampliar} />
-            <img src="/modelo-2.png" alt="Modelo 3D" onClick={ampliar} />
-            <img src="/modelo-3.png" alt="Modelo 3D" onClick={ampliar} />
-            <img src="/modelo-4.png" alt="Modelo 3D" onClick={ampliar} />
-            <img src="/modelo-5.png" alt="Modelo 3D" onClick={ampliar} />
-            <img src="/modelo-6.png" alt="Modelo 3D" onClick={ampliar} />
+            <img src="./modelo-1.png" alt="Modelo 3D" onClick={ampliar} />
+            <img src="./modelo-2.png" alt="Modelo 3D" onClick={ampliar} />
+            <img src="./modelo-3.png" alt="Modelo 3D" onClick={ampliar} />
+            <img src="./modelo-4.png" alt="Modelo 3D" onClick={ampliar} />
+            <img src="./modelo-5.png" alt="Modelo 3D" onClick={ampliar} />
+            <img src="./modelo-6.png" alt="Modelo 3D" onClick={ampliar} />
           </div>
         </div>
       </div>
@@ -106,28 +106,19 @@ function Projects() {
           <p>Aqui são algumas das peças gráficas que desenvolvi desde o primeiro semestre no curso, a maioria são projetos pessoais e tem algumas imagens que são posts do instagram da FAUeD.</p>
 
           <div className="galeria-graficos">
-            <img src="/grafico-1.png" alt="Peça gráfica" onClick={ampliar} />
-            <img src="/grafico-2.png" alt="Peça gráfica" onClick={ampliar} />
-            <img src="/grafico-3.png" alt="Peça gráfica" onClick={ampliar} />
-            <img src="/grafico-4.png" alt="Peça gráfica" onClick={ampliar} />
-            <img src="/grafico-5.png" alt="Peça gráfica" onClick={ampliar} />
-            <img src="/grafico-6.png" alt="Peça gráfica" onClick={ampliar} />
-            <img src="/grafico-7.png" alt="Peça gráfica" onClick={ampliar} />
-            <img src="/grafico-8.png" alt="Peça gráfica" onClick={ampliar} />
-            <img src="/grafico-9.png" alt="Peça gráfica" onClick={ampliar} />
+            <img src="./grafico-1.png" alt="Peça gráfica" onClick={ampliar} />
+            <img src="./grafico-2.png" alt="Peça gráfica" onClick={ampliar} />
+            <img src="./grafico-3.png" alt="Peça gráfica" onClick={ampliar} />
+            <img src="./grafico-4.png" alt="Peça gráfica" onClick={ampliar} />
+            <img src="./grafico-5.png" alt="Peça gráfica" onClick={ampliar} />
+            <img src="./grafico-6.png" alt="Peça gráfica" onClick={ampliar} />
+            <img src="./grafico-7.png" alt="Peça gráfica" onClick={ampliar} />
+            <img src="./grafico-8.png" alt="Peça gráfica" onClick={ampliar} />
+            <img src="./grafico-9.png" alt="Peça gráfica" onClick={ampliar} />
           </div>
         </div>
 
-        <div className="marquee marquee-titulo-mini" aria-hidden="true">
-          <div className="marquee-pista">
-            <p>SUPER GRAPHIC ULTRA MODERN GIRL</p>
-            <p>SUPER GRAPHIC ULTRA MODERN GIRL</p>
-            <p>SUPER GRAPHIC ULTRA MODERN GIRL</p>
-            <p>SUPER GRAPHIC ULTRA MODERN GIRL</p>
-            <p>SUPER GRAPHIC ULTRA MODERN GIRL</p>
-            <p>SUPER GRAPHIC ULTRA MODERN GIRL</p>
-          </div>
-        </div>
+        
       </div>
 
       {imagemAmpliada && (

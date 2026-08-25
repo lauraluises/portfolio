@@ -16,37 +16,37 @@ function Skills() {
 
       <div className="skills-lista">
         <div className="skill-item">
-          <img src="/icone-figma.png" alt="Figma" />
+          <img src="./icone-figma.png" alt="Figma" />
           <p>Figma</p>
           <span>Iniciante</span>
         </div>
 
         <div className="skill-item">
-          <img src="/icone-illustrator.webp" alt="Illustrator" />
+          <img src="./icone-illustrator.webp" alt="Illustrator" />
           <p>Illustrator</p>
           <span>Intermediário</span>
         </div>
 
         <div className="skill-item">
-          <img src="/icone-photoshop.png" alt="Photoshop" />
+          <img src="./icone-photoshop.png" alt="Photoshop" />
           <p>Photoshop</p>
           <span>Intermediário</span>
         </div>
 
         <div className="skill-item">
-          <img src="/icone-blender.webp" alt="Blender" />
+          <img src="./icone-blender.webp" alt="Blender" />
           <p>Blender</p>
           <span>Intermediário</span>
         </div>
         
         <div className="skill-item">
-          <img src="/icone-canva.jpg" alt="Canva" />
+          <img src="./icone-canva.jpg" alt="Canva" />
           <p>Canva</p> 
           <span>Intermediário</span>
         </div>
           
           <div className="skill-item">
-          <img src="/icone-fusion.png" alt="Fusion 360" />
+          <img src="./icone-fusion.png" alt="Fusion 360" />
           <p>Fusion 360</p>
           <span>Iniciante</span>
         </div>

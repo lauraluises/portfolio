@@ -11,7 +11,7 @@ function About() {
         projetos pessoais e artezinhas em mixed media que adoro fazer.</p>
       </div>
 
-      <img src="/colagem.png" alt="" className="about-imagem" />
+      <img src="./colagem.png" alt="" className="about-imagem" />
     </section>
   )
 }
